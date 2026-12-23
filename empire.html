@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Empire · Encyclopaedia Imperialis</title>
+  <meta name="description" content="The provinces of the Blueberry Empire of Bluberria.">
+  <link rel="icon" href="assets/img/crest.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js"></script>
+</head>
+<body data-page="empire">
+
+<header class="masthead">
+  <button class="icon-btn menu-btn" data-menu-toggle aria-expanded="false" aria-controls="sidebar">☰ Menu</button>
+  <a class="brand" href="index.html">
+    <img src="assets/img/crest.svg" alt="">
+    <span class="brand-title">Encyclopaedia Imperialis Bluberriana<span class="brand-sub">The chronicle of the Blueberry Empire</span></span>
+  </a>
+  <span class="spacer"></span>
+  <button class="icon-btn" data-theme-toggle>☾ Dark</button>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Site">
+    <h2>Contents</h2>
+    <ul>
+      <li><a data-nav="home" href="index.html">Main page</a></li>
+      <li><a data-nav="emperor" href="emperor.html">Emperor Pancakes</a></li>
+      <li><a data-nav="empire" href="empire.html">The Empire</a></li>
+      <li class="sub"><a data-nav="pancakistan" href="provinces/pancakistan.html">Pancakistan</a></li>
+      <li><a data-nav="warriors" href="warriors.html">Bluberrian Warriors</a></li>
+      <li><a data-nav="chronicles" href="chronicles.html">The Chronicles</a></li>
+    </ul>
+    <h2>At a glance</h2>
+    <ul>
+      <li>Capital: Griddleholm</li>
+      <li>Founded: Year 1 P.E.</li>
+      <li>Current year: 1189 P.E.</li>
+    </ul>
+  </nav>
+
+  <main class="article">
+    <h1>The Blueberry Empire</h1>
+    <p class="from">From the Imperial Archives, the encyclopedia of the Blueberry Empire</p>
+
+    <aside class="infobox" aria-label="Empire summary">
+      <div class="ib-title">Blueberry Empire of Bluberria</div>
+      <div class="ib-image">
+        <img src="assets/img/crest.svg" alt="Imperial crest">
+        <div class="ib-caption">Imperial arms</div>
+      </div>
+      <table>
+        <tr><th>Motto</th><td><em>Per Baccam, Imperium</em><br>“Through the Berry, Empire”</td></tr>
+        <tr><th>Anthem</th><td>“Rise, Ye Golden Stack”</td></tr>
+        <tr><th>Capital</th><td>Griddleholm</td></tr>
+        <tr><th>Ancient capital</th><td>Bluehollow</td></tr>
+        <tr class="ib-section"><th colspan="2">Government</th></tr>
+        <tr><th>Type</th><td>Imperial monarchy</td></tr>
+        <tr><th>Emperor</th><td><a href="emperor.html">Pancakes I</a></td></tr>
+        <tr><th>Legislature</th><td>Imperial Council</td></tr>
+        <tr class="ib-section"><th colspan="2">History</th></tr>
+        <tr><th>Founding</th><td>1 P.E.</td></tr>
+        <tr><th>Unification</th><td>702 P.E.</td></tr>
+        <tr class="ib-section"><th colspan="2">Other</th></tr>
+        <tr><th>Provinces</th><td>5</td></tr>
+        <tr><th>Currency</th><td>Silver Berry (⊛)</td></tr>
+        <tr><th>Colors</th><td>Blueberry blue &amp; maple gold</td></tr>
+      </table>
+    </aside>
+
+    <p class="lede">The <strong>Blueberry Empire of Bluberria</strong> is made up of five provinces, each ruled by a hereditary governor in the Emperor's name. Over twelve centuries the Empire has grown outward from the ancient groves of Bluehollow. Some lands were won by the swords of the <a href="warriors.html">Bluberrian warriors</a>, others by treaty, marriage, and, in at least one case, an exceptionally persuasive breakfast.<sup class="fn"><a href="#ref-1">[1]</a></sup> The crown jewel of the Empire is <a href="provinces/pancakistan.html">Pancakistan</a>, seat of the Imperial Stack Palace and of <a href="emperor.html">Emperor Pancakes</a>.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#map">Map of the Empire</a></li>
+        <li><a href="#provinces">Provinces</a></li>
+        <li><a href="#government">Government</a></li>
+        <li><a href="#references">References</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="map">Map of the Empire</h2>
+    <figure class="map-figure">
+      <svg viewBox="0 0 800 500" role="img" aria-labelledby="map-title">
+        <title id="map-title">Map of the five provinces of the Blueberry Empire</title>
+        <rect class="map-sea" x="0" y="0" width="800" height="500"/>
+        <text class="map-label small" x="150" y="440">The Syrup Sea</text>
+        <text class="map-label small" x="740" y="460">Eastern Wilds</text>
+
+        <a class="map-link" href="#wafflonia">
+          <path class="map-land" d="M260 80 L420 50 L560 90 L500 200 L420 160 L300 180 L250 140 Z"/>
+        </a>
+        <a class="map-link" href="#crepe-marches">
+          <path class="map-land" d="M560 90 L680 130 L720 260 L640 340 L490 300 L500 200 Z"/>
+        </a>
+        <a class="map-link" href="#butterreach">
+          <path class="map-land" d="M310 300 L400 330 L490 300 L640 340 L560 430 L400 450 L290 400 Z"/>
+        </a>
+        <a class="map-link" href="#maple-isles">
+          <path class="map-land" d="M90 200 L150 180 L180 230 L140 270 L95 250 Z"/>
+          <path class="map-land" d="M110 300 L160 290 L170 340 L120 350 Z"/>
+        </a>
+        <a class="map-link" href="provinces/pancakistan.html">
+          <path class="map-land crown" d="M300 180 L420 160 L500 200 L490 300 L400 330 L310 300 L280 240 Z"/>
+        </a>
+
+        <!-- Capitals -->
+        <path class="map-capital" d="M400 238 l4 9 10 1 -8 6 3 10 -9 -6 -9 6 3 -10 -8 -6 10 -1 z"/>
+        <circle class="map-capital" cx="420" cy="105" r="4"/>
+        <circle class="map-capital" cx="620" cy="215" r="4"/>
+        <circle class="map-capital" cx="460" cy="385" r="4"/>
+        <circle class="map-capital" cx="135" cy="222" r="4"/>
+        <circle class="map-capital" cx="330" cy="205" r="3"/>
+
+        <text class="map-label" x="400" y="225">Pancakistan</text>
+        <text class="map-label small" x="400" y="285">Griddleholm</text>
+        <text class="map-label small" x="345" y="200" style="text-anchor:start">Bluehollow</text>
+        <text class="map-label" x="410" y="90">Wafflonia</text>
+        <text class="map-label small" x="420" y="125">Gridiron</text>
+        <text class="map-label" x="615" y="200">Crêpe Marches</text>
+        <text class="map-label small" x="620" y="235">Fineleaf</text>
+        <text class="map-label" x="460" y="370">Butterreach</text>
+        <text class="map-label small" x="460" y="405">Churnford</text>
+        <text class="map-label" x="135" y="170">Maple Isles</text>
+        <text class="map-label small" x="135" y="242">Sapport</text>
+      </svg>
+      <figcaption>The five provinces of the Empire. Pancakistan, the crown jewel, is shown in gold; ★ marks the imperial capital. Click a province for details.</figcaption>
+    </figure>
+
+    <h2 id="provinces">Provinces</h2>
+    <div class="table-wrap">
+      <table class="wiki">
+        <thead><tr><th>Province</th><th>Capital</th><th>Joined</th><th>Known for</th></tr></thead>
+        <tbody>
+          <tr><td><strong><a href="provinces/pancakistan.html">Pancakistan</a></strong> ★</td><td>Griddleholm</td><td>1 P.E. (founding land)</td><td>Seat of the Emperor; the Eternal Griddle; the finest flour in the known world</td></tr>
+          <tr><td><strong>Wafflonia</strong></td><td>Gridiron</td><td>311 P.E.</td><td>Mountain fortresses with a grid pattern; iron forges</td></tr>
+          <tr><td><strong>Crêpe Marches</strong></td><td>Fineleaf</td><td>448 P.E.</td><td>Thin, rolling plains; poets and diplomats</td></tr>
+          <tr><td><strong>Butterreach</strong></td><td>Churnford</td><td>503 P.E.</td><td>Dairy lands; the bloodless Churning Accord</td></tr>
+          <tr><td><strong>Maple Isles</strong></td><td>Sapport</td><td>689 P.E.</td><td>Maple forests and syrup; flashpoint of the Great Syrup Wars</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 id="wafflonia">Wafflonia</h3>
+    <p>A rugged northern highland famous for its square-gridded mountain fortresses. Wafflonia resisted Bluberrian expansion for nearly two centuries. It was finally brought into the Empire after the decisive <a href="warriors.html#gridiron-pass">Battle of Gridiron Pass</a> in 311 P.E. Its forges still supply the blades of the Syrupguard.</p>
+
+    <h3 id="crepe-marches">Crêpe Marches</h3>
+    <p>The broad, flat eastern plains, whose people are known for refinement and a fondness for very long poems. The Marches swore fealty freely in 448 P.E., trading independence for protection against raiders from the Eastern Wilds.<sup class="fn"><a href="#ref-2">[2]</a></sup></p>
+
+    <h3 id="butterreach">Butterreach</h3>
+    <p>The southern dairy country. It joined the Empire in 503 P.E. under the <em>Churning Accord</em>, the only annexation in Bluberrian history achieved without a single soldier being deployed. Tradition holds that the treaty was signed over a breakfast that lasted three days.</p>
+
+    <h3 id="maple-isles">Maple Isles</h3>
+    <p>An archipelago in the Syrup Sea, covered in ancient maple forest. Control of its syrup trade set off the <a href="chronicles.html#syrup-wars">Great Syrup Wars</a> (612–689 P.E.), which ended with the <a href="warriors.html#sapport">Siege of Sapport</a> and the Isles' entry into the Empire.</p>
+
+    <h2 id="government">Government</h2>
+    <p>Supreme authority rests with the <a href="emperor.html">Emperor</a>, who rules with the advice of the <strong>Imperial Council</strong>. The Council is made up of the five provincial governors, the Grand Master of the <a href="warriors.html#order">Order of the Blue Berry</a>, and the Keeper of the Imperial Granary. The Council meets each Griddlemonth in the Hall of the Stack at Griddleholm.</p>
+
+    <h2>See also</h2>
+    <ul class="see-also">
+      <li><a href="provinces/pancakistan.html">Pancakistan</a></li>
+      <li><a href="chronicles.html">The Chronicles</a></li>
+      <li><a href="warriors.html">Bluberrian Warriors</a></li>
+      <li><a href="emperor.html">Emperor Pancakes</a></li>
+    </ul>
+
+    <section class="references" id="references">
+      <h2>References</h2>
+      <ol>
+        <li id="ref-1">Crumbworth, Aldous. <em>The Rise of the Stack: Twelve Centuries of Empire</em>. Griddleholm: Imperial Press, 1102 P.E., p. 44.</li>
+        <li id="ref-2">Delacrêpe, Marisol. <em>Oaths of the Plains</em>. Fineleaf: University Press of the Marches, 1133 P.E., ch. 3.</li>
+      </ol>
+    </section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  Encyclopaedia Imperialis Bluberriana · Compiled by the Imperial Archive of Griddleholm · Year 1189 of the Pancakian Era
+</footer>
+</body>
+</html>
